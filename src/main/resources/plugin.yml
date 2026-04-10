@@ -1,0 +1,6 @@
+name: GoldenChatBridge
+version: 1.0.0
+main: me.golden.chatbridge.Main
+api-version: 1.20
+author: pefati
+description: Companion plugin for GoldenVelocityUtils - enables persistent chat modes
